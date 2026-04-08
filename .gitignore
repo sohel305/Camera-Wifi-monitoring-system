@@ -1,0 +1,22 @@
+# Environments
+venv_cam/
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data and Models
+dataset/
+*.task
+*.mp4
+*.json
+*.jpg
+*.png
+
+# OS Files
+.DS_Store
+Thumbs.db
